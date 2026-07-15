@@ -1,7 +1,7 @@
 #include <catch2/catch_test_macros.hpp>
 #include "../solutions/two_sum_0001.h"
 
-TEST_CASE("Two Sum base case", "[0001]") {
+TEST_CASE("Two Sum base case") {
     Solution s;
 
     SECTION("base case") {

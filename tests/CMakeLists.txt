@@ -1,6 +1,7 @@
 add_executable(
         leetcode_cpp
         test_0001_two_sum.cpp
+        test_contains_duplicate_217.cpp
 )
 
 target_link_libraries(leetcode_cpp PRIVATE
