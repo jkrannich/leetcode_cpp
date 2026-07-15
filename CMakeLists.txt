@@ -3,4 +3,16 @@ project(leetcode_cpp)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(leetcode_cpp main.cpp)
+include(FetchContent)
+
+FetchContent_Declare(
+        Catch2
+        GIT_REPOSITORY  https://github.com/catchorg/Catch2.git
+        GIT_TAG v3.11.0
+)
+
+FetchContent_MakeAvailable(Catch2)
+
+enable_testing()
+
+add_subdirectory(tests)
