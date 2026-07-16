@@ -1,5 +1,4 @@
 #pragma once
-#include <array>
 #include <string>
 #include <unordered_map>
 #include "vector"
@@ -10,19 +9,10 @@ public:
         std::unordered_map<std::string, std::vector<std::string>> anagrams;
 
         for (const std::string& str : strs) {
-            std::array<int, 26> alphabet{};
-
-            for (char c : str) {
-                alphabet[c - 'a'] = 1;
-            }
-
-            std::string key;
-
-            for (int count : alphabet) {
-                key += std::to_string(count) + '#';
-            }
-
-            anagrams[key].push_back(str);
+            std::string sortedString;
+            sortedString = str;
+            std::sort(sortedString.begin(), sortedString.end());
+            anagrams[sortedString].push_back(str);
         }
 
         std::vector<std::vector<std::string>> result;
