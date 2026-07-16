@@ -1,5 +1,5 @@
 #include <catch2/catch_test_macros.hpp>
-#include "../solutions/contains_duplicate_217.h"
+#include "../solutions/contains_duplicate_0217.h"
 
 TEST_CASE("base case") {
     Solution s;
