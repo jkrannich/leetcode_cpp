@@ -19,10 +19,8 @@ public:
 
         //check in hashmap for highest occurances for k times
         for (int i{}; i < k; i++) {
-            int topOccurance{1}; //1 -> 2 -> 3
             int bestKey = -1;
             int bestCount = -1;
-            // result[2, 3]
             for (auto& pair : occurrences) {
                 if (pair.second > bestCount) {
                     bestCount = pair.second;
