@@ -8,28 +8,22 @@ public:
         std::vector<int> result;
         std::unordered_map<int, int> occurrences;
 
-        // nums=[1,2,2,3,3,3]
         for (int num : nums) {
             occurrences[num]++;
         }
 
-        // 1 -> 1
-        // 2 -> 2
-        // 3 -> 3
+        std::vector<std::pair<int, int>> array;
 
-        //check in hashmap for highest occurances for k times
-        for (int i{}; i < k; i++) {
-            int bestKey = -1;
-            int bestCount = -1;
-            for (auto& pair : occurrences) {
-                if (pair.second > bestCount) {
-                    bestCount = pair.second;
-                    bestKey = pair.first;
-                }
-            }
+        //array will have frequency -> number
+        for (const auto& pair : occurrences) {
+           array.push_back({pair.second, pair.first});
+        }
 
-            result.push_back(bestKey);
-            occurrences.erase(bestKey);
+        //sort in reverse order
+        std::sort(array.rbegin(), array.rend());
+
+        for (int i = 0; i < k; ++i) {
+            result.push_back(array[i].second);
         }
 
         return result;
