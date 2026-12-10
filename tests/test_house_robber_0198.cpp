@@ -1,4 +1,3 @@
-
 #include <catch2/catch_test_macros.hpp>
 #include "../solutions/house_robber_0198.h"
 
@@ -42,7 +41,7 @@ TEST_CASE("house robber tests") {
 
     SECTION("larger middle house") {
         std::vector<int> nums = {2, 10, 3, 1};
-        REQUIRE(s.rob(nums) == 10);
+        REQUIRE(s.rob(nums) == 11);
     }
 
     SECTION("skip the largest house") {
